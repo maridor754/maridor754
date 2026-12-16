@@ -34,10 +34,6 @@ team running a hotel management platform on AWS.
 - [**b2bye**](https://github.com/maridor754/b2bye) – browser extension (Firefox, Edge, Chromium)
   that hides body-leasing and staffing-agency offers on job boards.
 
-### Currently learning
-
-Argo CD · Prometheus
-
 ### Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/marian-d-0278a720b/)
